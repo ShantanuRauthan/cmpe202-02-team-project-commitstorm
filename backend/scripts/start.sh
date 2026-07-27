@@ -19,9 +19,9 @@ MVN_CMD="./mvnw"
 command -v "$MVN_CMD" >/dev/null || { echo "❌ Maven not found."; exit 1; }
 
 # 2) Defaults (can be overridden via .env)
-SPRING_DATASOURCE_URL="${SPRING_DATASOURCE_URL:-jdbc:mysql://commitstorm.c3k8w4gacaeh.us-west-2.rds.amazonaws.com:3306/campusMarket?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&createDatabaseIfNotExist=true}"
-SPRING_DATASOURCE_USERNAME="${SPRING_DATASOURCE_USERNAME:-admin}"
-SPRING_DATASOURCE_PASSWORD="${SPRING_DATASOURCE_PASSWORD:-commitstorm}"
+SPRING_DATASOURCE_URL="${SPRING_DATASOURCE_URL:-}"
+SPRING_DATASOURCE_USERNAME="${SPRING_DATASOURCE_USERNAME:-}"
+SPRING_DATASOURCE_PASSWORD="${SPRING_DATASOURCE_PASSWORD:-}"
 SERVER_PORT="${SERVER_PORT:-8080}"
 
 # 3) Optionally bring up DB with Docker Compose (set START_DB=true to enable local DB)
